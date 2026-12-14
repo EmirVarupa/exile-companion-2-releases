@@ -10,8 +10,6 @@ A Path of Exile 2 overlay for Windows: price check, quick price, and Runeshape p
 
 After that, the app updates itself.
 
-The **portable** .exe runs without installing, but it doesn't update itself.
-
 ## Versions
 
 The version number matches the Exiled Exchange 2 release this app is based on. For example,
